@@ -11,7 +11,7 @@ Trident Studios is a wedding photographer in Brandon, Manitoba, photographing we
 
 ## Brandon weddings in short
 - Price: Quoted to your date, hours and venue. No travel fee inside Brandon; travel within the prairies is included in most collections.
-- Included: Full-day coverage with candid moments, family photos, couple portraits and details, a sneak peek in about a week and a private online gallery in 12 to 16 weeks.
+- Included: Full-day coverage with candid moments, family photos, couple portraits and details, delivered in a private online gallery.
 - Service area: Brandon, Shilo, Carberry, Souris, Virden, Neepawa, Minnedosa and Clear Lake, plus the rest of Manitoba on request.
 - Lead time: Most couples book 12 to 18 months ahead for summer and early-autumn Saturdays.
 - Reply: Within 48 hours, Monday to Friday.
@@ -21,7 +21,7 @@ Four ways to work with us in Brandon and Westman. Each one is priced after a sho
 
 | Service | Coverage | What's included | Starting price |
 |---|---|---|---|
-| Wedding day | Full day, from getting ready to the first dances | Ceremony, family formals, couple portraits around Brandon, reception and details; timeline planning with you about three weeks out; sneak peek in about a week; full gallery in 12 to 16 weeks | Ask for a quote |
+| Wedding day | Full day, from getting ready to the first dances | Ceremony, family formals, couple portraits around Brandon, reception and details; timeline guidance one to three weeks before the wedding; private online gallery | Ask for a quote |
 | Engagement session | An hour or two, often at golden hour | One or two Brandon locations, such as the Riverbank trails, downtown or the Brandon Hills; edited online gallery | Ask for a quote |
 | Elopement or small ceremony | Shaped to your plans, for two or twenty | Ceremony, portraits and the people with you, at Clear Lake, in Riding Mountain National Park or in town | Ask for a quote |
 | Editorial and lifestyle | Per project | Brand stories, retreat coverage and portraits for Westman businesses and creatives | Ask for a quote |
@@ -102,13 +102,13 @@ Our approach is calm and observational. The best photographs come from trust, fr
 ## Brandon wedding photography FAQ.
 
 **How much does a wedding photographer cost in Brandon?**
-Every Brandon wedding is quoted to its date, hours and venue, so the quickest way to a number is the inquiry form or a call to +1-431-441-2676. Full-day collections cover getting ready through the first dances and include a sneak peek and a private online gallery. There is no travel fee inside Brandon, and travel within the prairies is included in most of our wedding collections.
+Every Brandon wedding is quoted to its date, hours and venue, so the quickest way to a number is the inquiry form or a call to +1-431-441-2676. Full-day collections cover getting ready through the first dances and include a private online gallery. There is no travel fee inside Brandon, and travel within the prairies is included in most of our wedding collections.
 
 **Where are the best photo spots in Brandon?**
 Good choices include the Riverbank Discovery Centre trails along the Assiniboine River, the older brick storefronts on Rosser Avenue downtown, the rolling hills and aspen bluffs of the Brandon Hills south of the city, and canola fields at the edge of town in July. In winter, the snowy river valley makes a quiet, bright backdrop for portraits.
 
 **How many photos do we get and how fast?**
-Gallery size depends on your hours and how the day unfolds, and we give you an estimate with your quote. You receive a sneak peek within about a week of the wedding and the full edited gallery in 12 to 16 weeks, delivered as a private online gallery you can share with family and download.
+Gallery size depends on your hours and how the day unfolds, and we give you an estimate with your quote. Your full edited gallery is delivered as a private online gallery you can share with family and download.
 
 **Do you shoot engagement sessions in Brandon?**
 Yes. An engagement session runs an hour or two, usually timed for golden hour, at one or two Brandon locations you choose: the Riverbank trails, downtown, the Brandon Hills or somewhere that matters to the two of you. Booking it a few months before the wedding means you will know how we work by the time the day arrives.
@@ -130,9 +130,6 @@ Yes. Our 10-hour collection includes timeline guidance one to three weeks before
 
 **What happens if our Brandon wedding runs late?**
 Timelines slip, especially once speeches start. Extra hours can be added before the wedding or during it, so if dinner runs long or you want the dance floor covered later than planned, tell your photographer on the day and they can stay for the extra time. If you already expect a late night, add the hours when you book so they are part of your plan from the start.
-
-**Do you photograph corporate events and Christmas parties in Brandon?**
-Yes. Our event photographers cover company parties, banquets and awards nights in Brandon, from the first arrivals to the dance floor, with candids of your guests, the speakers and every award handed out. In November 2026 we photographed a company holiday party in the Keystone Centre's UCT Pavilion from start to finish. Send your run of show, and we'll plan the coverage around the moments your team wants.
 
 ## Let's plan your Brandon wedding.
 We take on a small number of weddings each year so every couple gets our full attention. Tell us your date and venue and we will reply within 48 hours. Marrying in the city instead? Visit our [Winnipeg wedding photography](https://www.tridentstudios.ca/winnipeg/) page.

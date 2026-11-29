@@ -7,11 +7,11 @@ Winnipeg · Capital Region · Manitoba
 # Winnipeg wedding photography where the rivers meet.
 Weddings, engagements and elopements for Winnipeg couples, from St. Boniface and the Exchange District to the gardens of Assiniboine Park.
 
-Trident Studios provides wedding, engagement and elopement photography in Winnipeg, Manitoba, and across the Capital Region, including Selkirk, Steinbach, Stonewall and Headingley. Each wedding is quoted to its date, hours and venue, with full-day coverage, a sneak peek and a private online gallery, and travel within the prairies is included in most collections. We have photographed more than 300 couples over 10+ years, including a garden ceremony at the Leo Mol Sculpture Garden in Assiniboine Park. Book by calling [+1-431-441-2676](tel:+14314412676) or through the [inquiry form](https://www.tridentstudios.ca/inquiry/).
+Trident Studios provides wedding, engagement and elopement photography in Winnipeg, Manitoba, and across the Capital Region, including Selkirk, Steinbach, Stonewall and Headingley. Each wedding is quoted to its date, hours and venue, with full-day coverage and a private online gallery, and travel within the prairies is included in most collections. We have photographed more than 300 couples over 10+ years, including a garden ceremony at the Leo Mol Sculpture Garden in Assiniboine Park. Book by calling [+1-431-441-2676](tel:+14314412676) or through the [inquiry form](https://www.tridentstudios.ca/inquiry/).
 
 ## Winnipeg weddings in short
 - Price: Quoted to your date, hours and venue, with travel within the prairies included in most collections.
-- Included: Getting ready, ceremony, family formals, portraits around the city, reception and details. Sneak peek in about a week, full gallery in 12 to 16 weeks.
+- Included: Getting ready, ceremony, family formals, portraits around the city, reception and details. Delivered in a private online gallery.
 - Service area: Winnipeg, Selkirk, Steinbach, Stonewall, Oak Bluff, Headingley and Gimli.
 - Lead time: 12 to 18 months for summer and autumn Saturdays.
 - Winnipeg office: 425 Ballantrae Dr, Winnipeg, MB R3T 6H6. Replies within 48 hours.
@@ -21,7 +21,7 @@ A Winnipeg wedding often spans two or three locations: a church or hall for the 
 
 | Service | Coverage | What's included | Starting price |
 |---|---|---|---|
-| Wedding day | Full day, getting ready to the dance floor | Ceremony, family formals, couple portraits between ceremony and reception, and the reception, across your locations; a timeline meeting about three weeks out; sneak peek in about a week; gallery in 12 to 16 weeks | Ask for a quote |
+| Wedding day | Full day, getting ready to the dance floor | Ceremony, family formals, couple portraits between ceremony and reception, and the reception, across your locations; timeline guidance one to three weeks before the wedding; private online gallery | Ask for a quote |
 | Engagement session | An hour or two, usually golden hour | The Forks, the Exchange District, St. Boniface, Assiniboine Park or your own neighbourhood; edited online gallery | Ask for a quote |
 | Small wedding or elopement | For two or twenty | A ceremony in a park, a backyard or a restaurant private room, with portraits close by | Ask for a quote |
 | Editorial and lifestyle | Per project | Brand stories, retreat coverage and portraits for Winnipeg businesses and creatives | Ask for a quote |
@@ -77,7 +77,7 @@ Planning a Westman wedding? See our [wedding photographer in Brandon](https://ww
 ## Photographing Winnipeg across a whole day.
 For more than a decade we have photographed weddings, families and quiet moments across Winnipeg and all of Manitoba.
 
-Winnipeg weddings ask a photographer to move: a ceremony in St. Boniface, portraits in the Exchange, a reception across the river. About three weeks before the wedding we sit down with you to build the photo timeline, so travel between locations, family groups and golden-hour portraits all have room without cutting into time with your guests.
+Winnipeg weddings ask a photographer to move: a ceremony in St. Boniface, portraits in the Exchange, a reception across the river. One to three weeks before the wedding we sit down with you to build the photo timeline, so travel between locations, family groups and golden-hour portraits all have room without cutting into time with your guests.
 
 On the day we stay calm and observational. We chase honest light, wait for the small gestures and put as much care into the final edit as into the moment itself.
 
@@ -89,13 +89,13 @@ On the day we stay calm and observational. We chase honest light, wait for the s
 ## Winnipeg wedding photography FAQ.
 
 **How much does a wedding photographer cost in Winnipeg?**
-Each Winnipeg wedding is quoted to its date, hours and venue, because a downtown hotel wedding with portraits across the city plans differently from a backyard ceremony in River Heights. Send the inquiry form or call +1-431-441-2676 for a number. Full-day collections include a sneak peek and a private online gallery, and travel within the prairies is included in most collections.
+Each Winnipeg wedding is quoted to its date, hours and venue, because a downtown hotel wedding with portraits across the city plans differently from a backyard ceremony in River Heights. Send the inquiry form or call +1-431-441-2676 for a number. Full-day collections include a private online gallery, and travel within the prairies is included in most collections.
 
 **Where are the best photo spots in Winnipeg?**
 Good choices include the riverwalk and Esplanade Riel at The Forks, the brick warehouses and laneways of the Exchange District, the St. Boniface Cathedral facade, the Legislative Building grounds, and the English Garden and Leo Mol Sculpture Garden in Assiniboine Park. In winter, the river trail at The Forks and the snowy Exchange streets make striking backdrops.
 
 **How many photos do we get and how fast?**
-The number of photos follows your hours and the shape of the day, and your quote includes an estimate. Expect a sneak peek within about a week and the complete edited gallery in 12 to 16 weeks, in a private online gallery that is easy to share with family in Winnipeg and beyond and to download.
+The number of photos follows your hours and the shape of the day, and your quote includes an estimate. Your complete edited gallery arrives in a private online gallery that is easy to share with family in Winnipeg and beyond and to download.
 
 **Do you shoot engagement sessions in Winnipeg?**
 Yes. Winnipeg engagement sessions run an hour or two, usually at golden hour. Good backdrops include The Forks, the Exchange District, St. Boniface and Assiniboine Park, and a favourite coffee shop or neighbourhood street works just as well. A session a few months before the wedding means you will know how we work by the time the day arrives.
