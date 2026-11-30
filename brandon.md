@@ -131,6 +131,9 @@ Yes. Our 10-hour collection includes timeline guidance one to three weeks before
 **What happens if our Brandon wedding runs late?**
 Timelines slip, especially once speeches start. Extra hours can be added before the wedding or during it, so if dinner runs long or you want the dance floor covered later than planned, tell your photographer on the day and they can stay for the extra time. If you already expect a late night, add the hours when you book so they are part of your plan from the start.
 
+**Should we do a first look at our Brandon wedding?**
+It depends on your timeline. A first look means seeing each other privately before the ceremony, so your portraits and wedding party photos are done early and you can join cocktail hour with your guests. It helps most in fall and winter, when the sun sets around 5:40 pm in Brandon by late December. If walking down the aisle is the moment you want, we plan your portraits after the ceremony instead.
+
 ## Let's plan your Brandon wedding.
 We take on a small number of weddings each year so every couple gets our full attention. Tell us your date and venue and we will reply within 48 hours. Marrying in the city instead? Visit our [Winnipeg wedding photography](https://www.tridentstudios.ca/winnipeg/) page.
 
