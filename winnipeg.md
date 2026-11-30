@@ -121,6 +121,9 @@ For some spots, yes. At Assiniboine Park, photo sessions in the Leo Mol Sculptur
 **When is golden hour for wedding photos in Winnipeg?**
 In late June the sun sets in Winnipeg at about 9:40 pm, and by the end of July around 9:10, so the warm evening light usually lands during dinner or the speeches. We can build a short portrait break of 15 to 20 minutes into your timeline for it. By the end of August sunset is closer to 8:15, and by mid-September about 7:40, so we check the exact time for your date when we plan your photos.
 
+**What time is sunset for a winter wedding in Winnipeg?**
+Around the winter solstice the sun sets in Winnipeg at about 5:30 pm, by mid-January closer to 5:55, and by mid-February about 6:45. Manitoba stopped turning its clocks back in November 2026, so winter sunsets now come an hour later than they used to. When we plan your timeline, we check the exact sunset for your date and schedule your portraits around it.
+
 ## Tell us about your Winnipeg wedding.
 Send your date, venue and a little about your plans and we will reply within 48 hours. Getting married in Westman? Visit our [Brandon wedding photographer](https://www.tridentstudios.ca/brandon/) page.
 
