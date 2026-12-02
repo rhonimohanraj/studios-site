@@ -1,4 +1,4 @@
-# Trident Studios | Wedding Photography in Brandon & Winnipeg
+# Trident Studios Photography | Brandon & Winnipeg Weddings
 
 > Editorial wedding, engagement, elopement and lifestyle photography based in Brandon, Manitoba, serving Brandon, Winnipeg, Regina and all of Manitoba and Saskatchewan. Part of Trident Event Group.
 
