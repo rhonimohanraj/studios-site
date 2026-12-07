@@ -134,6 +134,9 @@ Timelines slip, especially once speeches start. Extra hours can be added before 
 **Should we do a first look at our Brandon wedding?**
 It depends on your timeline. A first look means seeing each other privately before the ceremony, so your portraits and wedding party photos are done early and you can join cocktail hour with your guests. It helps most in fall and winter, when the sun sets around 5:40 pm in Brandon by late December. If walking down the aisle is the moment you want, we plan your portraits after the ceremony instead.
 
+**Do you photograph high school grads around Brandon?**
+Yes. Our grad package covers 8 to 10 hours, long enough to follow a Westman grad from the ceremony into the evening. Expect 30 to 50 photos an hour in an online gallery that families can share, delivered within 4 to 6 weeks of the grad, and we can bring a second photographer for a bigger class. We photographed Westman grads in 2025 and 2026. Send the school, date and class size for a quote.
+
 ## Let's plan your Brandon wedding.
 We take on a small number of weddings each year so every couple gets our full attention. Tell us your date and venue and we will reply within 48 hours. Marrying in the city instead? Visit our [Winnipeg wedding photography](https://www.tridentstudios.ca/winnipeg/) page.
 
