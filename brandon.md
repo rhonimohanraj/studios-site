@@ -137,6 +137,9 @@ It depends on your timeline. A first look means seeing each other privately befo
 **Do you photograph high school grads around Brandon?**
 Yes. Our grad package covers 8 to 10 hours, long enough to follow a Westman grad from the ceremony into the evening. Expect 30 to 50 photos an hour in an online gallery that families can share, delivered within 4 to 6 weeks of the grad, and we can bring a second photographer for a bigger class. We photographed Westman grads in 2025 and 2026. Send the school, date and class size for a quote.
 
+**Do you photograph galas and company events in Brandon?**
+Yes. Alongside weddings, we photograph Brandon galas, awards nights and company parties. This fall that included a gala in the Victoria Inn's Grand Salon in September and, on November 21, 2026, a company holiday party in the Keystone Centre's UCT Hall, covered from 5 pm to 1 am: the candids, the award presentations and every speaker. Send the venue, date and run of events, and we'll quote the coverage.
+
 ## Let's plan your Brandon wedding.
 We take on a small number of weddings each year so every couple gets our full attention. Tell us your date and venue and we will reply within 48 hours. Marrying in the city instead? Visit our [Winnipeg wedding photography](https://www.tridentstudios.ca/winnipeg/) page.
 
