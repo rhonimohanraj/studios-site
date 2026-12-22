@@ -127,6 +127,9 @@ Around the winter solstice the sun sets in Winnipeg at about 5:30 pm, by mid-Jan
 **Can we take wedding photos at the Manitoba Legislative Building?**
 Yes, with some rules. Photos outside on the grounds need no booking. Inside, wedding photos are allowed only on the Grand Staircase and in the Rotunda, in one-hour slots (weekdays 5 to 6 pm, plus set weekend times), for up to 25 people, and the couple has to request the booking in writing themselves. Guests 18 and over show government ID at security, and ceremonies aren't allowed in the building or on the grounds.
 
+**How many hours of photography does a Winnipeg wedding need?**
+Our collections run from about 5 hours, enough for the ceremony, family photos, your portraits and the start of the reception, up to 10 hours, which follows the day from getting ready to the first dances. In Winnipeg, allow drive time if you get ready in one part of the city, marry in another and stop at Assiniboine Park or The Forks for portraits on the way. Extra hours can be added before or during the wedding.
+
 ## Tell us about your Winnipeg wedding.
 Send your date, venue and a little about your plans and we will reply within 48 hours. Getting married in Westman? Visit our [Brandon wedding photographer](https://www.tridentstudios.ca/brandon/) page.
 
